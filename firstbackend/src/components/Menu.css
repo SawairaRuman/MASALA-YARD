@@ -1,0 +1,243 @@
+.menu-wrapper {
+  width: 100%;
+}
+
+.tandoor-section {
+  background-color: #2B1105;
+  width: 100%;
+  padding: 72px 48px;
+}
+
+.tandoor-container {
+  max-width: 1360px;
+  margin: 0 auto;
+}
+
+.tandoor-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 40px;
+  gap: 16px;
+}
+
+.tandoor-heading {
+  font-family: "Archivo Black", "Arial Black", sans-serif;
+  font-size: 32px;
+  font-weight: 900;
+  color: #FFF8EE;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin: 0;
+}
+
+.view-menu-btn {
+  font-family: "Inter", Arial, sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+  color: #FBAE3C;
+  text-decoration: none;
+  padding: 10px 22px;
+  border: 1px solid rgba(251, 174, 60, 0.5);
+  border-radius: 50px;
+  transition: all 0.25s ease;
+}
+
+.view-menu-btn:hover {
+  background-color: #FBAE3C;
+  color: #2B1105;
+  border-color: #FBAE3C;
+}
+
+.tandoor-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 28px;
+}
+
+.tandoor-card {
+  opacity: 0;
+  transform: translateY(45px) scale(0.92);
+  transition:
+    opacity 0.6s ease-out var(--delay, 0s),
+    transform 0.75s cubic-bezier(0.22, 1.25, 0.36, 1) var(--delay, 0s);
+}
+
+.tandoor-card.pop-in {
+  opacity: 1;
+  transform: translateY(0) scale(1);
+}
+
+.tandoor-img-box {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  background-color: #3D1908;
+  margin-bottom: 18px;
+}
+
+.tandoor-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.tandoor-card:hover .tandoor-img {
+  transform: scale(1.06);
+}
+
+.tandoor-title-row {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 8px;
+}
+
+.tandoor-name {
+  font-family: "Inter", Arial, sans-serif;
+  font-size: 16px;
+  font-weight: 700;
+  color: #FFF8EE;
+  margin: 0;
+}
+
+.tandoor-price {
+  font-family: "Inter", Arial, sans-serif;
+  font-size: 15px;
+  font-weight: 700;
+  color: #FBAE3C;
+}
+
+.tandoor-desc {
+  font-family: "Inter", Arial, sans-serif;
+  font-size: 12.5px;
+  line-height: 1.55;
+  color: #C9B2A0;
+  margin: 0 0 14px 0;
+}
+
+.tandoor-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.tandoor-tag {
+  font-family: "Inter", Arial, sans-serif;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.7px;
+  color: #DFCBB9;
+  text-transform: uppercase;
+  padding: 5px 10px;
+  border: 1px solid rgba(255, 248, 238, 0.16);
+  border-radius: 4px;
+  background-color: rgba(255, 248, 238, 0.03);
+}
+
+.dietary-part {
+  background-color: #6E3012;
+  width: 100%;
+  padding: 56px 48px 72px;
+}
+
+.dietary-container {
+  max-width: 1360px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.dietary-divider {
+  border: none;
+  border-top: 1px solid rgba(255, 248, 238, 0.16);
+  margin: 0 0 44px 0;
+}
+
+.dietary-heading {
+  font-family: "Archivo Black", "Arial Black", sans-serif;
+  font-size: 28px;
+  font-weight: 900;
+  color: #FFF8EE;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin: 0 0 48px 0;
+}
+
+.dietary-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 32px;
+}
+
+.dietary-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.dietary-icon {
+  width: 30px;
+  height: 30px;
+  color: #FBAE3C;
+  margin-bottom: 14px;
+}
+
+.dietary-icon svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.dietary-title {
+  font-family: "Inter", Arial, sans-serif;
+  font-size: 14px;
+  font-weight: 700;
+  color: #FFF8EE;
+  margin: 0 0 8px 0;
+}
+
+.dietary-text {
+  font-family: "Inter", Arial, sans-serif;
+  font-size: 12px;
+  line-height: 1.55;
+  color: #E2CFC0;
+  max-width: 240px;
+  margin: 0;
+}
+
+@media (max-width: 960px) {
+  .tandoor-section,
+  .dietary-part {
+    padding: 56px 24px;
+  }
+
+  .tandoor-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .dietary-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 36px 24px;
+  }
+}
+
+@media (max-width: 640px) {
+  .tandoor-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .tandoor-heading,
+  .dietary-heading {
+    font-size: 23px;
+  }
+
+  .tandoor-grid,
+  .dietary-grid {
+    grid-template-columns: 1fr;
+  }
+}

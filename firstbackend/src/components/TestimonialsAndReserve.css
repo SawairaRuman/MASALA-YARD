@@ -1,0 +1,195 @@
+@import url('https://googleapis.com');
+
+:root {
+  --bg-espresso: #261409;
+  --card-surface: #361c0d;
+  --card-border: #532c16;
+  --accent-amber: #f8b334;
+  --accent-amber-hover: #ffbe47;
+  --text-white: #ffffff;
+  --text-muted: #e5d8ce;
+  --text-dark: #1e1810;
+}
+
+.my-showcase {
+  background-color: var(--bg-espresso);
+  color: var(--text-white);
+  font-family: 'Inter', sans-serif;
+  padding: 84px 0 110px;
+  position: relative;
+  overflow: hidden;
+}
+
+.my-heading {
+  font-family: 'Archivo Black', 'Arial Black', sans-serif;
+  font-size: clamp(1.75rem, 3.2vw, 2.5rem);
+  text-transform: uppercase;
+  text-align: center;
+  letter-spacing: 0.8px;
+  color: var(--text-white);
+  margin: 0 auto 48px;
+  padding: 0 24px;
+}
+
+.my-heading--large {
+  font-size: clamp(2.1rem, 4vw, 3.1rem);
+  margin-bottom: 20px;
+}
+
+.my-testimonials {
+  position: relative;
+  margin-bottom: 88px;
+}
+
+.my-carousel-wrapper {
+  position: relative;
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 40px;
+}
+
+.my-cards-grid {
+  display: grid;
+  gap: 24px;
+}
+
+.my-testimonial-card {
+  background-color: var(--card-surface);
+  border: 1px solid var(--card-border);
+  border-radius: 6px;
+  padding: 28px 28px 32px;
+  min-height: 155px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: transform 0.25s ease, border-color 0.25s ease;
+}
+
+.my-testimonial-card:hover {
+  transform: translateY(-3px);
+  border-color: rgba(248, 179, 52, 0.45);
+}
+
+.my-testimonial-quote {
+  color: var(--text-white);
+  font-size: 0.92rem;
+  line-height: 1.55;
+  margin-bottom: 20px;
+}
+
+.my-testimonial-author {
+  color: var(--accent-amber);
+  font-size: 0.82rem;
+  font-weight: 500;
+}
+
+.my-testimonial-author span {
+  color: var(--accent-amber);
+  opacity: 0.92;
+}
+
+.my-carousel-controls {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 46px;
+  margin-left: -28px;
+  margin-right: -28px;
+}
+
+.my-arrow-btn {
+  width: 24px;
+  height: 28px;
+  background-color: #ffffff;
+  color: #1e1810;
+  border: none;
+  border-radius: 2px;
+  font-size: 1.15rem;
+  font-weight: 600;
+  line-height: 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.35);
+  transition: background-color 0.2s ease, transform 0.15s ease;
+}
+
+.my-arrow-btn:hover {
+  background-color: var(--accent-amber);
+  transform: scale(1.06);
+}
+
+.my-reserve {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 0 24px;
+  text-align: center;
+}
+
+.my-reserve-subtitle {
+  color: var(--text-muted);
+  font-size: 0.95rem;
+  line-height: 1.65;
+  margin-bottom: 34px;
+}
+
+.my-reserve-actions {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.my-btn {
+  font-family: inherit;
+  font-size: 0.88rem;
+  font-weight: 600;
+  padding: 14px 34px;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: all 0.22s ease;
+}
+
+.my-btn--primary {
+  background-color: var(--accent-amber);
+  color: var(--text-dark);
+  border: 1.5px solid var(--accent-amber);
+}
+
+.my-btn--primary:hover {
+  background-color: var(--accent-amber-hover);
+  border-color: var(--accent-amber-hover);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 18px rgba(248, 179, 52, 0.25);
+}
+
+.my-btn--outline {
+  background-color: transparent;
+  color: var(--accent-amber);
+  border: 1.5px solid rgba(248, 179, 52, 0.55);
+}
+
+.my-btn--outline:hover {
+  border-color: var(--accent-amber);
+  background-color: rgba(248, 179, 52, 0.1);
+  transform: translateY(-2px);
+}
+
+
+@media (max-width: 768px) {
+  .my-showcase {
+    padding: 64px 0 84px;
+  }
+
+  .my-carousel-wrapper {
+    padding: 0 24px;
+  }
+
+  .my-carousel-controls {
+    margin-left: 0;
+    margin-right: 0;
+    margin-top: 28px;
+  }
+}
